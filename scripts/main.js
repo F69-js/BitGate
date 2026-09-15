@@ -23,9 +23,9 @@ physicsWorker.onmessage = (e) => {
                 target.charge = upd.charge;
                 target.isActive = upd.isActive;
                 target.isBlown = upd.isBlown;
-            }
+            };
         });
-    }
+    };
 };
 
 /**
