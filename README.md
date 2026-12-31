@@ -28,5 +28,5 @@
 - Q:NOTが動作しません。
   - A:VCCとGND(色がついているピン)に電気が来ていて、緑色のテキストが出ていますか？
 ---
-copyright(c) 2026 [F69minrcraft.](https://github.com/F69-js)
+copyright(c) 2026-2027 [F69minrcraft.](https://github.com/F69-js)
 # Create With Gemini.
